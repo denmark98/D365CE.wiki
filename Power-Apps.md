@@ -10,3 +10,16 @@
 | Use environment variables with Entra auth for SQL schemas | 2025W1 | – | Feb 3, 2025 | Jul 27, 2025 | 2025W1 PDF |
 | View Copilot & agent settings in Power Platform Admin Center | 2025W1 | – | – | May 19, 2025 | 2025W1 PDF |
 | View usage & value metrics for Copilot in Power Apps | 2025W1 | Aug 7, 2025 | – | Aug 14, 2025 | 2025W1 PDF |
+
+---
+
+### Missing Years Note
+
+The PDFs for the following release waves **do not contain itemized Power Apps feature lists with preview/GA dates**, only narrative investment areas:
+
+- **2023 Release Wave 1 (Apr–Sep 2023)**  
+- **2023 Release Wave 2 (Oct 2023–Mar 2024)**  
+- **2024 Release Wave 2 (Oct 2024–Mar 2025)**  
+- **2025 Release Wave 2 (Oct 2025–Mar 2026)**  
+
+Because these documents provide *no feature-level entries*, they cannot be represented in the table above.
